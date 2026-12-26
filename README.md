@@ -1,12 +1,21 @@
 # Ellen Winchester — Portfólio
 
-Site de portfólio cinematográfico da artista **Ellen Winchester** — atriz, maquiadora artística, diretora, produtora e dubladora, graduanda em Teatro (Licenciatura em Artes Cênicas) pela UFC.
+![Hero](screenshots/hero.jpg)
 
-## Sobre o projeto
+Site de portfólio **cinematográfico** da artista **Ellen Winchester** — atriz, maquiadora artística, diretora, produtora e dubladora, graduanda em Teatro (Licenciatura em Artes Cênicas) pela UFC.
 
-Portfólio web em página única, com clima de cinema: fundo escuro de sala de projeção, grão de filme, blur, glassmorphism, parallax e animações fotográficas (Ken Burns, foco de câmera).
+**No ar:** https://ellen-winchester-portfolio.vercel.app
 
-Seções: hero, sobre, áreas de atuação, teatro, cinema, maquiagem artística e contato.
+## Stack
+
+- **TypeScript** — interações (lightbox, parallax, reveal on scroll, cursor glow)
+- **CSS** — glassmorphism, blur, grão de filme, vinheta, animações fotográficas (Ken Burns, foco de câmera)
+- **Vite** — dev server e build
+- **Vercel** — deploy contínuo a partir do repositório privado
+
+## Seções
+
+Hero em tela cheia · Sobre · Áreas de atuação · Teatro (capas 21:9 com parallax) · Cinema · Maquiagem artística · Contato (WhatsApp, Instagram, e-mail)
 
 ## Trabalhos em destaque
 
@@ -14,15 +23,14 @@ Seções: hero, sobre, áreas de atuação, teatro, cinema, maquiagem artística
 - **Cinema:** Acólita (atriz e maquiadora), C.I.C — Central de Inteligência Cearense, O Melhor Amigo
 - **Maquiagem:** Amigos da Onça, Acólita e testes de caracterização
 
-## Screenshots
-
-![Hero](screenshots/hero.jpg)
-![Sobre](screenshots/sobre.jpg)
 ![Teatro](screenshots/teatro.jpg)
+![Maquiagem artística](screenshots/maquiagem.jpg)
 
 ## Contato da artista
 
 - Instagram: [@ellen.winchester_](https://instagram.com/ellen.winchester_)
 - E-mail: Ellenwinchesteratriz@gmail.com
 
-> Repositório showcase. O código-fonte fica em repositório privado.
+> Repositório showcase. O código-fonte (TypeScript + Vite) fica em repositório privado.
+>
+> Powered by J64D & Scarlet Studio.
