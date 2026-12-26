@@ -1,6 +1,8 @@
 # Ellen Winchester — Portfólio
 
-![Hero](screenshots/hero.jpg)
+![Site — hero](screenshots/site-hero.png)
+
+![Site — sobre e áreas](screenshots/site-sobre.png)
 
 Site de portfólio **cinematográfico** da artista **Ellen Winchester** — atriz, maquiadora artística, diretora, produtora e dubladora, graduanda em Teatro (Licenciatura em Artes Cênicas) pela UFC.
 
@@ -23,8 +25,9 @@ Hero em tela cheia · Sobre · Áreas de atuação · Teatro (capas 21:9 com par
 - **Cinema:** Acólita (atriz e maquiadora), C.I.C — Central de Inteligência Cearense, O Melhor Amigo
 - **Maquiagem:** Amigos da Onça, Acólita e testes de caracterização
 
-![Teatro](screenshots/teatro.jpg)
-![Maquiagem artística](screenshots/maquiagem.jpg)
+![Site — teatro](screenshots/site-teatro.png)
+
+![Site — maquiagem artística](screenshots/site-maquiagem.png)
 
 ## Contato da artista
 
